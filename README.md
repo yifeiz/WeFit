@@ -5,10 +5,10 @@ This is our cool project for Hack Western 7! We hope you like it, as we had a gr
 
 ## Running Everything
 
-Ensure that you have `node` and `npm` available (preferably above v10).
+Ensure that you have `node` and `npm` available (Node 20.19 or newer).
 ```
 npm install # in the root directory
-npx lerna bootstrap # installs all dependencies for both packages (frontend and backend)
+npm run bootstrap # installs all dependencies for both packages (frontend and backend)
 cd packages/frontend
 npm start
 ```
